@@ -1,1 +1,1 @@
-* 0.0.1
+* **v0.0.1**(pre): First initial release to test launcher 
